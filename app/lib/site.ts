@@ -10,7 +10,7 @@ export const site = {
   tagline: 'Software que sale a producción.',
   location: 'Paraná, Entre Ríos · Argentina',
   timezone: 'GMT-3',
-  url: 'https://matutech.dev',
+  url: 'https://matudev-theta.vercel.app',
   email: 'matiasgonzalez.652@gmail.com',
   phoneDisplay: '+54 9 3454 43-2164',
   phoneE164: '5493454432164',
