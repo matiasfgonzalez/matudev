@@ -952,3 +952,43 @@ a {
     background: var(--ink-700);
   }
 }
+
+/* ─── Páginas legales (privacidad, términos) ─── */
+.legal-body {
+  color: var(--fg-muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.legal-body > * + * {
+  margin-top: 1rem;
+}
+.legal-body h2 {
+  margin-top: 2.5rem;
+  color: var(--fg);
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.legal-body h3 {
+  margin-top: 1.75rem;
+  color: var(--fg);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.legal-body ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.legal-body li + li {
+  margin-top: 0.5rem;
+}
+.legal-body a {
+  color: var(--signal-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.legal-body strong,
+.legal-body code {
+  color: var(--fg);
+}

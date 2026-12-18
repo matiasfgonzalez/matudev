@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Logomark, Wordmark } from './brand';
 import { links, nav, site } from '../lib/site';
 import { products } from '../lib/products';
@@ -103,10 +104,12 @@ export function Footer() {
             © {year} {site.brand} · {site.legalName}
           </p>
           <p
-            className="mono"
+            className="mono flex flex-wrap items-center justify-center gap-x-4 gap-y-1"
             style={{ fontSize: '0.75rem', color: 'var(--fg-dim)' }}
           >
-            Hecho con Next.js y Tailwind, en Entre Ríos
+            <Link href="/privacidad">Privacidad</Link>
+            <Link href="/terminos">Términos</Link>
+            <span>Hecho con Next.js y Tailwind, en Entre Ríos</span>
           </p>
         </div>
       </div>
