@@ -27,6 +27,7 @@ function structuredData() {
         description:
           'Desarrollo de aplicaciones móviles, plataformas web y herramientas de escritorio a medida.',
         url: site.url,
+        sameAs: [links.youtube],
         email: site.email,
         telephone: `+${site.phoneE164}`,
         areaServed: 'AR',

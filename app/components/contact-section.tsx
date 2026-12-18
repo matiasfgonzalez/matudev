@@ -2,13 +2,15 @@
 
 import { Mail, ArrowUpRight } from 'lucide-react';
 import { Reveal } from './reveal';
-import { WhatsAppIcon, GitHubIcon, LinkedInIcon } from './brand';
+import { WhatsAppIcon, GitHubIcon, LinkedInIcon, YouTubeIcon } from './brand';
 import { links, site } from '../lib/site';
 
-/* Sólo los perfiles profesionales: el código y la trayectoria. */
+/* Sólo los perfiles profesionales: el código, la trayectoria y el canal,
+   donde se ven los productos andando. */
 const socials = [
   { Icon: GitHubIcon, label: 'GitHub', href: links.github },
   { Icon: LinkedInIcon, label: 'LinkedIn', href: links.linkedin },
+  { Icon: YouTubeIcon, label: 'YouTube', href: links.youtube },
 ];
 
 export function ContactSection() {
